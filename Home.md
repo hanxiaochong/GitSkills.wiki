@@ -1,1 +1,1 @@
-Welcome to the GitSkills wiki!
+1. [训练计划](管理后台/训练计划)
